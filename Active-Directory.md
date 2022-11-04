@@ -52,7 +52,49 @@ On-premises refers to IT infrastructure hardware and software applications that 
        - and Kerberos / NTLM authentication.
          You can use these domain services without the need to deploy, manage, and patch domain controllers(DCs) in the cloud.
 
-    -  
+    - Azure AD Connect is a hybrid service to connect your on-premise Active Directory to your Azure Account
+    - Azure AD Connect allows for seamless Single Sign On from your on-premise workstation to Microsoft Azure
+    - Azure AD Connect has the following features:
+      - Password hash synchronization - sign-in method, synchronizes a hash of a users on-premises AD password with Azure AD
+      - Pass-through authentication - sign-in method, allows users to use the same password on-premises and in the cloud
+      - Federation integration - hybrid environment using an on-premises AD FS infrastructure, for certificate renewal
+      - Synchronization - responsible for creating users, groups, and others objects, ensures on-premise and cloud data matches
+      - Health Monitoring - robust monitoring and provide a central location in the Azure portal (Azure AD Connect Health) to view this activity
+      
+   - Active Directory - Users 
+     - Users represent an identity for an person or employee in your domain.
+     - A user has login credentials and can use them to log into the Azure Portal
+     - You can assign roles and administrative roles to users 
+     - you can add users to groups
+     - you can enforce authentication methods such as (MFA) Multi-Factor Authentication
+     - you can track users sign in
+     - track devices user's login from and allow or deny devices.
+     - assign Microsoft licenses 
+         - Users - a user belongs  to your organization
+         - Guest Users - a guest user belongs to another organization
+
+  - Azure AD Groups
+     - Groups lets the resource owner (or Azure AD directory owner), assign a set of access permissions to all the members of the group, instead of having to provide the rights one-by-one.
+     - Groups contain:
+         - Owners - Has permissions to add and remove members 
+         - Members - Have permissions to do things
+     - Assignment
+         - You can assign roles directly to a group
+         - You can assign applications directly to a group
+     - Request to join Groups
+         - The group owner can let users find their own groups to join, instead of assigning them.
+         - The owner can also set up the group to automatically accept all users that join or to require approval.  
+
+     - Assign Access Rights - There are four ways to assign resource access rights to your users:
+         - Direct assignment - The resource owner directly assigns the user to the resource.
+         - Group assignment - The resource owner assigns an Azure AD group to the resource, which automatically give3s all of the group members access to the resource
+         - Rule-based assignment - the resource owner creates a group and users a rule to define which users are assigned to a specific resource.
+         - External authority assignment - Access comes from an external source, such as an on-premises directory or a SaaS app. 
+      
+
+
+
+
 
 
 
