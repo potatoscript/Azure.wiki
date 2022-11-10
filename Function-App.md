@@ -65,7 +65,7 @@ public class DataEntity : TableEntity
    public string ModelId { get; set; }
 }
 ```
-
+![image](https://user-images.githubusercontent.com/55839355/201077265-c1ef7ae1-331d-4ae7-865a-c8b5a04c9ccd.png)
 
 
 
