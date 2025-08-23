@@ -1,5 +1,26 @@
 # 🟡 AWS Basics Hands‑on Guide (Step‑by‑Step)
 
+| Section | Topic |
+|---------|-------|
+| 0️⃣ | [Cloud Fundamentals](#0-📚-cloud-fundamentals) |
+| 0️⃣ | [EC2 vs RDS vs S3 (at a glance)](#ec2-vs-rds-vs-s3-at-a-glance) |
+| 0️⃣ | [Why virtual machines (VMs)?](#why-virtual-machines-vms) |
+| 1️⃣ | [Prerequisites](#1-🧰-prerequisites) |
+| 2️⃣ | [SSH & SCP Basics (Windows & Mac)](#2-🔑-ssh--scp-basics-windows--mac) |
+| 2️⃣ | [Windows — SSH & SCP](#2-a-windows-cmd-powershell-—-ssh--scp) |
+| 2️⃣ | [macOS — SSH & SCP](#2-b-macos-—-ssh--scp) |
+| 2️⃣ | [Keep-alive settings](#2-c-🛡️-keep-alive-avoid-idle-disconnects) |
+| 3️⃣ | [Linux Basics](#3-🐧-linux-basics-you-used-today) |
+| 4️⃣ | [Build a Web Server on EC2 (Apache)](#4-🌐-build-a-web-server-on-ec2-apache) |
+| 5️⃣ | [Install PHP 8 & Test](#5-🐘-install-php-8--test) |
+| 6️⃣ | [Install MySQL Server on EC2](#6-🐬-install-mysql-server-on-ec2-community-edition) |
+| 7️⃣ | [Amazon RDS (MySQL) from EC2](#7-🛢️-amazon-rds-mysql-from-ec2) |
+| 8️⃣ | [AMI Snapshot & Cleanup](#8-💾-ami-snapshot--cleanup) |
+| 9️⃣ | [Troubleshooting Cheatsheet](#9-⚠️-troubleshooting-cheatsheet) |
+| 🔟 | [What you learned today](#10-🧠-what-you-learned-today) |
+| 🔟+1️⃣ | [Step-by-Step EC2 + Apache + PHP Commands](#1️⃣-connect-to-your-ec2-instance) |
+```
+
 
 ## 0) 📚 Cloud Fundamentals
 
