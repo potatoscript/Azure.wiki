@@ -1,11 +1,11 @@
 # 🟡 AWS Basics Hands‑on Guide (Step‑by‑Step)
 
-| Section | Topic |
+|  | Topic |
 |---------|-------|
-| 01. | [Cloud Fundamentals](#0-📚-cloud-fundamentals) |
+| 01. | [Cloud Fundamentals](#cloud-fundamentals) |
 | 02. | [EC2 vs RDS vs S3 (at a glance)](#ec2-vs-rds-vs-s3-at-a-glance) |
 | 03. | [Why virtual machines (VMs)?](#why-virtual-machines-vms) |
-| 04. | [Prerequisites](#1-🧰-prerequisites) |
+| 04. | [Prerequisites](#prerequisites) |
 | 05. | [SSH & SCP Basics (Windows & Mac)](#2-🔑-ssh--scp-basics-windows--mac) |
 | 06. | [Windows — SSH & SCP](#2-a-windows-cmd-powershell-—-ssh--scp) |
 | 07. | [macOS — SSH & SCP](#2-b-macos-—-ssh--scp) |
@@ -22,25 +22,25 @@
 ```
 
 
-## Cloud Fundamentals
+##Cloud Fundamentals
 
 * **SaaS → “Just use it.”** You only use the application; provider manages platform & infrastructure. *Examples: Gmail, Salesforce.*
 * **PaaS → “You build the app; provider runs the environment.”** You focus on code; provider manages runtime, scaling, OS. *Examples: AWS Elastic Beanstalk, Heroku.*
 * **IaaS → “You build and manage almost everything.”** You get virtual machines, networks, disks; you install OS packages, runtimes, and apps. *Examples: Amazon EC2, EBS, VPC.*
 
-### EC2 vs RDS vs S3 (at a glance)
+###EC2 vs RDS vs S3 (at a glance)
 
 * **EC2 (compute/VM)**: Run servers you fully control (OS, packages, apps). Great for custom workloads. 💻
 * **RDS (managed database)**: Provider runs MySQL/PostgreSQL/etc. You get endpoints, not OS access. Lower ops burden. 🗄️
 * **S3 (object storage)**: Store files (objects) cheaply and durably; not a server or DB. 📦
 
-### Why virtual machines (VMs)?
+###Why virtual machines (VMs)?
 
 Isolation, fast provisioning, snapshots/AMIs, consistent environments, and scaling flexibility. ✅
 
 ---
 
-## Prerequisites
+##Prerequisites
 
 * AWS account with access to **EC2**, **RDS**, **VPC**, **Security Groups**.
 * A **key pair (.pem)** created/downloaded from: **EC2 → Key Pairs**.
