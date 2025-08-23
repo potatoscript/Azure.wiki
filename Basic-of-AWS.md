@@ -2,7 +2,7 @@
 
 |  | Topic |
 |---------|-------|
-| 01. | [Cloud Fundamentals](#cloud-fundamentals) |
+| 01. | [Cloud Fundamentals](#Cloud-Fundamentals) |
 | 02. | [EC2 vs RDS vs S3 (at a glance)](#ec2-vs-rds-vs-s3-at-a-glance) |
 | 03. | [Why virtual machines (VMs)?](#why-virtual-machines-vms) |
 | 04. | [Prerequisites](#prerequisites) |
