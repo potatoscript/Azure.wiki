@@ -6,9 +6,9 @@
 | 02. | [EC2 vs RDS vs S3 (at a glance)](#ec2-vs-rds-vs-s3-at-a-glance) |
 | 03. | [Why virtual machines (VMs)?](#why-virtual-machines-vms) |
 | 04. | [Prerequisites](#prerequisites) |
-| 05. | [SSH & SCP Basics (Windows & Mac)](#2-🔑-ssh--scp-basics-windows--mac) |
-| 06. | [Windows — SSH & SCP](#2-a-windows-cmd-powershell-—-ssh--scp) |
-| 07. | [macOS — SSH & SCP](#2-b-macos-—-ssh--scp) |
+| 05. | [SSH & SCP Basics (Windows & Mac)](#ssh--scp-basics-windows--mac) |
+| 06. | [Windows — SSH & SCP](#a-windows-cmd-powershell-—-ssh--scp) |
+| 07. | [macOS — SSH & SCP](#b-macos-—-ssh--scp) |
 | 08. | [Keep-alive settings](#2-c-🛡️-keep-alive-avoid-idle-disconnects) |
 | 09. | [Linux Basics](#3-🐧-linux-basics-you-used-today) |
 | 10. | [Build a Web Server on EC2 (Apache)](#4-🌐-build-a-web-server-on-ec2-apache) |
@@ -19,28 +19,28 @@
 | 15. | [Troubleshooting Cheatsheet](#9-⚠️-troubleshooting-cheatsheet) |
 | 16. | [What you learned today](#10-🧠-what-you-learned-today) |
 | 17. | [Step-by-Step EC2 + Apache + PHP Commands](#1️⃣-connect-to-your-ec2-instance) |
-```
 
+---
 
-##Cloud Fundamentals
+## Cloud Fundamentals
 
 * **SaaS → “Just use it.”** You only use the application; provider manages platform & infrastructure. *Examples: Gmail, Salesforce.*
 * **PaaS → “You build the app; provider runs the environment.”** You focus on code; provider manages runtime, scaling, OS. *Examples: AWS Elastic Beanstalk, Heroku.*
 * **IaaS → “You build and manage almost everything.”** You get virtual machines, networks, disks; you install OS packages, runtimes, and apps. *Examples: Amazon EC2, EBS, VPC.*
 
-###EC2 vs RDS vs S3 (at a glance)
+### EC2 vs RDS vs S3 (at a glance)
 
 * **EC2 (compute/VM)**: Run servers you fully control (OS, packages, apps). Great for custom workloads. 💻
 * **RDS (managed database)**: Provider runs MySQL/PostgreSQL/etc. You get endpoints, not OS access. Lower ops burden. 🗄️
 * **S3 (object storage)**: Store files (objects) cheaply and durably; not a server or DB. 📦
 
-###Why virtual machines (VMs)?
+### Why virtual machines (VMs)?
 
 Isolation, fast provisioning, snapshots/AMIs, consistent environments, and scaling flexibility. ✅
 
 ---
 
-##Prerequisites
+## Prerequisites
 
 * AWS account with access to **EC2**, **RDS**, **VPC**, **Security Groups**.
 * A **key pair (.pem)** created/downloaded from: **EC2 → Key Pairs**.
@@ -53,7 +53,7 @@ Isolation, fast provisioning, snapshots/AMIs, consistent environments, and scali
 
 ---
 
-## 2) 🔑 SSH & SCP Basics (Windows & Mac)
+## SSH & SCP Basics (Windows & Mac)
 
 ### What is SSH?
 
